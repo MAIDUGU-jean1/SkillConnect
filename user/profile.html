@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile - Skill Connect</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/user.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Skill Connect</h1>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../authentication/login.html">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="profile.html" class="active">Profile</a></li>
+          <li><a href="browse-jobs.html">Browse Jobs</a></li>
+          <li><a href="applications.html">My Applications</a></li>
+          <li><a href="messages.html">Messages</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h2>My Profile</h2>
+        <div class="profile-section">
+          <div class="profile-image">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face"
+              alt="Profile Picture"
+            />
+            <button class="btn-secondary">Change Photo</button>
+          </div>
+          <form id="profile-form" class="profile-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                value="John Doe"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                value="john.doe@example.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                value="+1 (555) 123-4567"
+              />
+            </div>
+            <div class="form-group">
+              <label for="location">Location</label>
+              <input
+                type="text"
+                id="location"
+                name="location"
+                value="New York, NY"
+              />
+            </div>
+            <div class="form-group">
+              <label for="bio">Bio</label>
+              <textarea id="bio" name="bio" rows="4">
+Experienced software developer with 5+ years in web development.</textarea
+              >
+            </div>
+            <div class="form-group">
+              <label for="skills">Skills (comma-separated)</label>
+              <input
+                type="text"
+                id="skills"
+                name="skills"
+                value="JavaScript, React, Node.js, Python"
+              />
+            </div>
+            <button type="submit" class="btn-primary">Update Profile</button>
+          </form>
+        </div>
+      </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="user.js"></script>
+  </body>
+</html>

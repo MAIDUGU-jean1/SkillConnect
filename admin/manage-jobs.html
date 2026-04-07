@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Jobs - Skill Connect Admin</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/admin.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Skill Connect Admin</h1>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../authentication/login.html">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="manage-users.html">Manage Users</a></li>
+          <li><a href="manage-jobs.html" class="active">Manage Jobs</a></li>
+          <li><a href="manage-applications.html">Manage Applications</a></li>
+          <li><a href="reports.html">Reports</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h2>Manage Jobs</h2>
+        <button class="btn-primary" id="add-job-btn">Add New Job</button>
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Job Title</th>
+                <th>Company</th>
+                <th>Posted By</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Senior Frontend Developer</td>
+                <td>TechCorp Inc.</td>
+                <td>sarah.johnson@example.com</td>
+                <td>Active</td>
+                <td>
+                  <button class="btn-secondary">Edit</button>
+                  <button class="btn-danger">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Full Stack Engineer</td>
+                <td>InnovateLabs</td>
+                <td>michael.brown@example.com</td>
+                <td>Active</td>
+                <td>
+                  <button class="btn-secondary">Edit</button>
+                  <button class="btn-danger">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td>DevOps Engineer</td>
+                <td>CloudTech Solutions</td>
+                <td>admin@skillconnect.com</td>
+                <td>Pending</td>
+                <td>
+                  <button class="btn-secondary">Edit</button>
+                  <button class="btn-success">Approve</button>
+                  <button class="btn-danger">Reject</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

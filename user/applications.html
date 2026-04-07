@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Applications - Skill Connect</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/user.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Skill Connect</h1>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../authentication/login.html">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="browse-jobs.html">Browse Jobs</a></li>
+          <li>
+            <a href="applications.html" class="active">My Applications</a>
+          </li>
+          <li><a href="messages.html">Messages</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h2>My Job Applications</h2>
+        <div class="applications-list">
+          <div class="application-card">
+            <h3>Senior Frontend Developer</h3>
+            <p class="company">TechCorp Inc.</p>
+            <p class="status">Status: Under Review</p>
+            <p class="date">Applied on: March 15, 2024</p>
+            <button class="btn-secondary">View Details</button>
+          </div>
+          <div class="application-card">
+            <h3>Full Stack Engineer</h3>
+            <p class="company">InnovateLabs</p>
+            <p class="status">Status: Interview Scheduled</p>
+            <p class="date">Applied on: March 10, 2024</p>
+            <button class="btn-secondary">View Details</button>
+          </div>
+          <div class="application-card">
+            <h3>DevOps Engineer</h3>
+            <p class="company">CloudTech Solutions</p>
+            <p class="status">Status: Rejected</p>
+            <p class="date">Applied on: March 5, 2024</p>
+            <button class="btn-secondary">View Details</button>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="user.js"></script>
+  </body>
+</html>

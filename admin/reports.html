@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reports - Skill Connect Admin</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/admin.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Skill Connect Admin</h1>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../authentication/login.html">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="manage-users.html">Manage Users</a></li>
+          <li><a href="manage-jobs.html">Manage Jobs</a></li>
+          <li><a href="manage-applications.html">Manage Applications</a></li>
+          <li><a href="reports.html" class="active">Reports</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h2>Reports & Analytics</h2>
+        <div class="reports-grid">
+          <div class="report-card">
+            <h3>User Registration Trends</h3>
+            <p>Last 30 days: 127 new users</p>
+            <p>Last 7 days: 34 new users</p>
+            <p>Growth rate: +12%</p>
+          </div>
+          <div class="report-card">
+            <h3>Job Posting Statistics</h3>
+            <p>Total active jobs: 89</p>
+            <p>Jobs posted this month: 23</p>
+            <p>Average applications per job: 38.7</p>
+          </div>
+          <div class="report-card">
+            <h3>Application Success Rate</h3>
+            <p>Total applications: 3,456</p>
+            <p>Interview rate: 24%</p>
+            <p>Hire rate: 8%</p>
+          </div>
+          <div class="report-card">
+            <h3>Popular Job Categories</h3>
+            <ul>
+              <li>Frontend Development: 45%</li>
+              <li>Full Stack: 30%</li>
+              <li>Backend: 15%</li>
+              <li>DevOps: 10%</li>
+            </ul>
+          </div>
+        </div>
+        <button class="btn-primary" id="export-btn">Export Report</button>
+      </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

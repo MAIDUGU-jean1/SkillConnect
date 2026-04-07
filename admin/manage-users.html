@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Users - Skill Connect Admin</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/admin.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Skill Connect Admin</h1>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../authentication/login.html">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="manage-users.html" class="active">Manage Users</a></li>
+          <li><a href="manage-jobs.html">Manage Jobs</a></li>
+          <li><a href="manage-applications.html">Manage Applications</a></li>
+          <li><a href="reports.html">Reports</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h2>Manage Users</h2>
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>John Doe</td>
+                <td>john.doe@example.com</td>
+                <td>Job Seeker</td>
+                <td>Active</td>
+                <td>
+                  <button class="btn-secondary">Edit</button>
+                  <button class="btn-danger">Suspend</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Sarah Johnson</td>
+                <td>sarah.johnson@example.com</td>
+                <td>Employer</td>
+                <td>Active</td>
+                <td>
+                  <button class="btn-secondary">Edit</button>
+                  <button class="btn-danger">Suspend</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Michael Brown</td>
+                <td>michael.brown@example.com</td>
+                <td>Job Seeker</td>
+                <td>Inactive</td>
+                <td>
+                  <button class="btn-secondary">Edit</button>
+                  <button class="btn-success">Activate</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

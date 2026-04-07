@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard - Skill Connect</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/admin.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Skill Connect Admin</h1>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../authentication/login.html">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li><a href="dashboard.html" class="active">Dashboard</a></li>
+          <li><a href="manage-users.html">Manage Users</a></li>
+          <li><a href="manage-jobs.html">Manage Jobs</a></li>
+          <li><a href="manage-applications.html">Manage Applications</a></li>
+          <li><a href="reports.html">Reports</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h2>Admin Dashboard</h2>
+        <div class="dashboard-cards">
+          <div class="card">
+            <h3>Total Users</h3>
+            <p>1,247</p>
+            <span class="change positive">+12% this month</span>
+          </div>
+          <div class="card">
+            <h3>Active Jobs</h3>
+            <p>89</p>
+            <span class="change positive">+5 this week</span>
+          </div>
+          <div class="card">
+            <h3>Total Applications</h3>
+            <p>3,456</p>
+            <span class="change positive">+23% this month</span>
+          </div>
+          <div class="card">
+            <h3>Revenue</h3>
+            <p>$12,345</p>
+            <span class="change positive">+8% this month</span>
+          </div>
+        </div>
+
+        <section class="recent-activity">
+          <h3>Recent Activity</h3>
+          <ul>
+            <li>New user registered: john.doe@example.com</li>
+            <li>Job posted: Senior Developer at TechCorp</li>
+            <li>Application submitted for Frontend Developer position</li>
+            <li>User profile updated: sarah.johnson@example.com</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

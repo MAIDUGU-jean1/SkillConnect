@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Details - Skill Connect</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/user.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Skill Connect</h1>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../authentication/login.html">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="browse-jobs.html">Browse Jobs</a></li>
+          <li><a href="applications.html">My Applications</a></li>
+          <li><a href="messages.html">Messages</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <div class="job-details">
+          <h2>Senior Frontend Developer</h2>
+          <p class="company">TechCorp Inc.</p>
+          <p class="location">New York, NY</p>
+          <p class="salary">$120,000 - $150,000 per year</p>
+          <div class="job-image">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=300&fit=crop"
+              alt="Tech team"
+            />
+          </div>
+          <h3>Job Description</h3>
+          <p>
+            We are looking for an experienced frontend developer to join our
+            dynamic team. You will be responsible for building user-facing web
+            applications using modern technologies.
+          </p>
+          <h3>Requirements</h3>
+          <ul>
+            <li>5+ years of experience in frontend development</li>
+            <li>Proficiency in React, JavaScript, and CSS</li>
+            <li>Experience with state management libraries</li>
+            <li>Knowledge of responsive design principles</li>
+          </ul>
+          <h3>Benefits</h3>
+          <ul>
+            <li>Competitive salary and equity</li>
+            <li>Health, dental, and vision insurance</li>
+            <li>Flexible work hours</li>
+            <li>Professional development opportunities</li>
+          </ul>
+          <button class="btn-primary" id="apply-btn">Apply Now</button>
+          <button class="btn-secondary" id="save-btn">Save Job</button>
+        </div>
+      </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="user.js"></script>
+  </body>
+</html>

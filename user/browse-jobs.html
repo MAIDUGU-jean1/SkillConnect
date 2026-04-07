@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browse Jobs - Skill Connect</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/user.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Skill Connect</h1>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../authentication/login.html">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="browse-jobs.html" class="active">Browse Jobs</a></li>
+          <li><a href="applications.html">My Applications</a></li>
+          <li><a href="messages.html">Messages</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h2>Browse Jobs</h2>
+        <div class="search-filter">
+          <input type="text" placeholder="Search jobs..." id="job-search" />
+          <select id="job-filter">
+            <option value="">All Categories</option>
+            <option value="frontend">Frontend</option>
+            <option value="backend">Backend</option>
+            <option value="fullstack">Full Stack</option>
+            <option value="devops">DevOps</option>
+          </select>
+        </div>
+        <div class="jobs-list" id="jobs-list">
+          <div class="job-card">
+            <h3>Senior Frontend Developer</h3>
+            <p class="company">TechCorp Inc.</p>
+            <p class="location">New York, NY</p>
+            <p class="description">
+              We are looking for an experienced frontend developer to join our
+              team...
+            </p>
+            <div class="job-tags">
+              <span>React</span>
+              <span>JavaScript</span>
+              <span>CSS</span>
+            </div>
+            <a href="job-details.html?id=1" class="btn-primary">View Details</a>
+          </div>
+          <div class="job-card">
+            <h3>Full Stack Engineer</h3>
+            <p class="company">InnovateLabs</p>
+            <p class="location">San Francisco, CA</p>
+            <p class="description">
+              Join our innovative team to build cutting-edge web applications...
+            </p>
+            <div class="job-tags">
+              <span>Node.js</span>
+              <span>React</span>
+              <span>MongoDB</span>
+            </div>
+            <a href="job-details.html?id=2" class="btn-primary">View Details</a>
+          </div>
+          <div class="job-card">
+            <h3>DevOps Engineer</h3>
+            <p class="company">CloudTech Solutions</p>
+            <p class="location">Remote</p>
+            <p class="description">
+              Manage our cloud infrastructure and CI/CD pipelines...
+            </p>
+            <div class="job-tags">
+              <span>AWS</span>
+              <span>Docker</span>
+              <span>Kubernetes</span>
+            </div>
+            <a href="job-details.html?id=3" class="btn-primary">View Details</a>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="user.js"></script>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Messages - Skill Connect</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/user.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Skill Connect</h1>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../authentication/login.html">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="browse-jobs.html">Browse Jobs</a></li>
+          <li><a href="applications.html">My Applications</a></li>
+          <li><a href="messages.html" class="active">Messages</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h2>Messages</h2>
+        <div class="messages-container">
+          <div class="message-list">
+            <div class="message-item active">
+              <img
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50&h=50&fit=crop&crop=face"
+                alt="Sender"
+              />
+              <div class="message-info">
+                <h4>HR Manager, TechCorp</h4>
+                <p>Thank you for your application...</p>
+                <span class="timestamp">2 hours ago</span>
+              </div>
+            </div>
+            <div class="message-item">
+              <img
+                src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&crop=face"
+                alt="Sender"
+              />
+              <div class="message-info">
+                <h4>Recruiter, InnovateLabs</h4>
+                <p>Interview invitation...</p>
+                <span class="timestamp">1 day ago</span>
+              </div>
+            </div>
+          </div>
+          <div class="message-thread">
+            <div class="message-header">
+              <h3>HR Manager, TechCorp</h3>
+            </div>
+            <div class="message-content">
+              <div class="message received">
+                <p>
+                  Thank you for your application to the Senior Frontend
+                  Developer position. We were impressed by your experience and
+                  would like to schedule an interview.
+                </p>
+                <span class="timestamp">March 20, 2024 10:30 AM</span>
+              </div>
+              <div class="message sent">
+                <p>
+                  Thank you! I'm excited about the opportunity. When would be a
+                  good time for the interview?
+                </p>
+                <span class="timestamp">March 20, 2024 11:00 AM</span>
+              </div>
+            </div>
+            <div class="message-input">
+              <textarea placeholder="Type your message..."></textarea>
+              <button class="btn-primary">Send</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="user.js"></script>
+  </body>
+</html>

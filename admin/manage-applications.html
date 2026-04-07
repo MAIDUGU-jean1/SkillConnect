@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Applications - Skill Connect Admin</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/admin.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">Skill Connect Admin</h1>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../authentication/login.html">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="manage-users.html">Manage Users</a></li>
+          <li><a href="manage-jobs.html">Manage Jobs</a></li>
+          <li>
+            <a href="manage-applications.html" class="active"
+              >Manage Applications</a
+            >
+          </li>
+          <li><a href="reports.html">Reports</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h2>Manage Applications</h2>
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Applicant</th>
+                <th>Job Title</th>
+                <th>Company</th>
+                <th>Status</th>
+                <th>Applied Date</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>John Doe</td>
+                <td>Senior Frontend Developer</td>
+                <td>TechCorp Inc.</td>
+                <td>Under Review</td>
+                <td>2024-03-15</td>
+                <td>
+                  <button class="btn-secondary">View</button>
+                  <button class="btn-success">Approve</button>
+                  <button class="btn-danger">Reject</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Jane Smith</td>
+                <td>Full Stack Engineer</td>
+                <td>InnovateLabs</td>
+                <td>Interview Scheduled</td>
+                <td>2024-03-10</td>
+                <td>
+                  <button class="btn-secondary">View</button>
+                  <button class="btn-success">Approve</button>
+                  <button class="btn-danger">Reject</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Bob Johnson</td>
+                <td>DevOps Engineer</td>
+                <td>CloudTech Solutions</td>
+                <td>Rejected</td>
+                <td>2024-03-05</td>
+                <td>
+                  <button class="btn-secondary">View</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>
